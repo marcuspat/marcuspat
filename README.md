@@ -1,10 +1,10 @@
 <div align="center">
 
-![Marcus Patman — Public repositories, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/overview.svg?v=3)
+![Marcus Patman — Public repositories, stars, forks and filtered public and private commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/overview.svg?v=4)
 
-Every day, [GitHub Actions](https://github.com/marcuspat/marcuspat/blob/main/.github/workflows/profile.yml) runs [a Python script in this repository](https://github.com/marcuspat/marcuspat/blob/main/scripts/profile.py) that fetches public data from GitHub’s GraphQL API and builds the animated SVGs. The embedded demos are recordings of actual runs.
+Every day, [GitHub Actions](https://github.com/marcuspat/marcuspat/blob/main/.github/workflows/profile.yml) runs [a Python script in this repository](https://github.com/marcuspat/marcuspat/blob/main/scripts/profile.py) that combines public GitHub data with filtered commit counts to build the animated charts. The embedded demos are recordings of actual runs.
 
-The [overview](https://github.com/marcuspat/marcuspat/blob/main/scripts/README.md) counts public repositories owned by @marcuspat, excluding forks. Commit totals cover all contributors on default branches over the last 90 days.
+The [overview](https://github.com/marcuspat/marcuspat/blob/main/scripts/README.md) shows **90 days of commits** from all contributors on the default branches of @marcuspat’s public and private repositories. We exclude forks, known bots and recurring automated updates. All other metrics and project rows cover public repositories only.
 
 **Los Angeles, CA · Principal Agentic & Platform Engineer**
 
@@ -24,7 +24,7 @@ Technologies I’ve used in my projects
 
 [Claude](https://claude.ai) · [ChatGPT](https://chatgpt.com/) · [MCP](https://modelcontextprotocol.io/) · [Grafana](https://grafana.com/)
 
-### [![Hire Me — Marcus Patman](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/hire.svg?v=3)](https://marcuspatman.space)
+### [![Hire Me — Marcus Patman](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/hire.svg?v=4)](https://marcuspatman.space)
 
 [Stars](https://github.com/marcuspat?tab=repositories&sort=stargazers) · [Crates](https://crates.io/users/marcuspat) · [Contributions](https://github.com/marcuspat) · [Website](https://marcuspatman.space)
 
@@ -41,7 +41,7 @@ Technologies I’ve used in my projects
 
 ## Choose your entry point
 
-![Portfolio map from engineering goals to projects](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/entry.svg?v=3)
+![Portfolio map from engineering goals to projects](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/entry.svg?v=4)
 
 One portfolio, many ways in — start with the problem you want to solve. Every "Start here" is something you can actually open: a public repo, a live site, or a `cargo install`.
 
@@ -57,13 +57,13 @@ One portfolio, many ways in — start with the problem you want to solve. Every 
 
 `Gate` · `Map` · `Remember` · `Ship` · `Operate` — gate the diff (turbo-flow), map the codebase (codescope), remember across sessions (turbo-brain v2), ship the tool (7 crates), operate the product (Ancuria).
 
-![Gate, map, remember, ship and operate with recent Turbo Flow activity](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/pipeline.svg?v=3)
+![Gate, map, remember, ship and operate with recent Turbo Flow activity](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/pipeline.svg?v=4)
 
 [Turbo Rig analytics screenshot](assets/turbo-rig-analytics.jpg)
 
 ## The Turbo Rig Stack — A DevOps Tool for AI Coding Agents
 
-![Turbo Rig — animated review loop and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/rig.svg?v=3)
+![Turbo Rig — animated review loop and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/rig.svg?v=4)
 
 [Turbo Rig architecture diagram](https://github.com/marcuspat/marcuspat/blob/main/assets/turbo-rig-stack.svg)
 
@@ -81,7 +81,7 @@ One portfolio, many ways in — start with the problem you want to solve. Every 
 
 ## The Turbo-Flow Stack — A Developer Tool for AI-Written Code
 
-![Turbo Flow — animated review workflow and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/flow.svg?v=3)
+![Turbo Flow — animated review workflow and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/flow.svg?v=4)
 
 [Turbo Flow architecture diagram](https://github.com/marcuspat/marcuspat/blob/main/assets/turbo-flow-stack.svg)
 
@@ -129,7 +129,7 @@ Next.js 16 · React 19 · Prisma · PostgreSQL · Conekta · Banxico
 
 ## Developer Tooling
 
-![Developer tooling — animated tool demos and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/tools.svg?v=3)
+![Developer tooling — animated tool demos and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/tools.svg?v=4)
 
 [Tooling diagram](assets/developer-tooling.svg)
 
@@ -153,7 +153,7 @@ More tooling — `secret-scan`, `codescope`, and the rest of the lab — lives a
 
 ### Lab / Demos
 
-![Lab projects — animated lab pipeline and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/lab.svg?v=3)
+![Lab projects — animated lab pipeline and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/lab.svg?v=4)
 
 [Lab diagram](assets/lab-demos.svg)
 
@@ -174,7 +174,7 @@ Experiments, proofs of concept, and agentic demos.
 
 ## Published Rust Crates
 
-![Rust projects — animated crate conveyor and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/crates.svg?v=3)
+![Rust projects — animated crate conveyor and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/crates.svg?v=4)
 
 [Crate overview](assets/published-crates.svg) · [Downloads on crates.io](https://crates.io/users/marcuspat)
 
@@ -211,7 +211,7 @@ GitHub release tags refer to the source repositories. The crates `secretscan` an
 
 ## Ecosystem Sites
 
-![Seven ecosystem sites with Turbo Flow and Turbo Rig stars](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/sites.svg?v=3)
+![Seven ecosystem sites with Turbo Flow and Turbo Rig stars](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/sites.svg?v=4)
 
 - [adventurewavelabs.space](https://www.adventurewavelabs.space) — Adventure Wave Labs: the research lab behind Turbo Flow and Turbo Rig, with its labs, initiatives, and repos
 - [turboflow.online](https://www.turboflow.online) — Turbo Flow: the developer tool / rules layer for AI-written code (open source, bilingual EN/ES)
@@ -227,7 +227,7 @@ GitHub release tags refer to the source repositories. The crates `secretscan` an
 
 I've reviewed seven titles for Packt Publishing since 2020, with two print credits. I read manuscripts, test code examples, and send technical feedback to editors.
 
-![Packt — animated review steps and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/reviews.svg?v=3)
+![Packt — animated review steps and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/reviews.svg?v=4)
 
 [Review process diagram](assets/packt-review-process.svg)
 
@@ -250,7 +250,7 @@ I've reviewed seven titles for Packt Publishing since 2020, with two print credi
 
 ## Organizations
 
-![Marcus Patman and both labs with public repository counts](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/organizations.svg?v=3)
+![Marcus Patman and both labs with public repository counts](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/organizations.svg?v=4)
 
 | Org | Focus |
 |---|---|
