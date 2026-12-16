@@ -139,7 +139,13 @@ ET.register_namespace("", SVG[1:-1])
 def diagram(filename):
     """Fit one of our local illustrations above its live data table."""
     root = ET.parse(ART_DIR / filename).getroot()
-    width, height = int(root.get("width")), int(root.get("height"))
+    # Size by drawing coordinates even when the source uses CSS units.
+    try:
+        _, _, width, height = map(float, root.attrib["viewBox"].replace(",", " ").split())
+        if not (0 < width < float("inf") and 0 < height < float("inf")):
+            raise ValueError
+    except (KeyError, ValueError) as error:
+        raise ValueError(f"Invalid diagram viewBox in {filename}") from error
     h = round(height * 936 / width)
     root.attrib.update(x="12", y="12", width="936", height=str(h))
     palette = {"#22d3ee": ACCENT, "#6e7681": "#a9b7ce", "#8b949e": "#b4bfd3"}
@@ -163,7 +169,9 @@ def diagram(filename):
             parent.attrib.pop("id", None)
             for child in list(parent):
                 if child.tag.startswith(SVG + "animate"):
-                    if child.tag == SVG + "animateMotion":
+                    # Hide only the travelling dots with no static coordinates.
+                    if (child.tag == SVG + "animateMotion" and parent.tag == SVG + "circle"
+                            and "cx" not in parent.attrib and "cy" not in parent.attrib):
                         parent.set("visibility", "hidden")
                     parent.remove(child)
         style = ET.SubElement(root, "style")
