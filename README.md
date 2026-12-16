@@ -61,7 +61,7 @@ One portfolio, many ways in — start with the problem you want to solve. Every 
 
 ## The Turbo Rig Stack — A DevOps Tool for AI Coding Agents
 
-![Turbo Rig — Releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/rig.svg)
+![Turbo Rig — animated review loop and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/rig.svg)
 
 [Turbo Rig architecture diagram](https://github.com/marcuspat/marcuspat/blob/main/assets/turbo-rig-stack.svg)
 
@@ -79,7 +79,7 @@ One portfolio, many ways in — start with the problem you want to solve. Every 
 
 ## The Turbo-Flow Stack — A Developer Tool for AI-Written Code
 
-![Turbo Flow — Releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/flow.svg)
+![Turbo Flow — animated review workflow and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/flow.svg)
 
 [Turbo Flow architecture diagram](https://github.com/marcuspat/marcuspat/blob/main/assets/turbo-flow-stack.svg)
 
@@ -123,7 +123,7 @@ Next.js 16 · React 19 · Prisma · PostgreSQL · Conekta · Banxico
 
 ## Developer Tooling
 
-![Developer tooling — Releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/tools.svg)
+![Developer tooling — animated tool demos and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/tools.svg)
 
 [Tooling diagram](assets/developer-tooling.svg)
 
@@ -143,7 +143,7 @@ More tooling — `secret-scan`, `codescope`, and the rest of the lab — lives a
 
 ### Lab / Demos
 
-![Lab projects — Releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/lab.svg)
+![Lab projects — animated lab pipeline and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/lab.svg)
 
 [Lab diagram](assets/lab-demos.svg)
 
@@ -164,7 +164,7 @@ Experiments, proofs of concept, and agentic demos.
 
 ## Published Rust Crates
 
-![Rust projects — Releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/crates.svg)
+![Rust projects — animated crate conveyor and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/crates.svg)
 
 [Crate overview](assets/published-crates.svg) · [Downloads on crates.io](https://crates.io/users/marcuspat)
 
@@ -217,7 +217,7 @@ GitHub release tags refer to the source repositories. The crates `secretscan` an
 
 I've reviewed seven titles for Packt Publishing since 2020, with two print credits. I read manuscripts, test code examples, and send technical feedback to editors.
 
-![Packt — Releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/reviews.svg)
+![Packt — animated review steps and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/reviews.svg)
 
 [Review process diagram](assets/packt-review-process.svg)
 
