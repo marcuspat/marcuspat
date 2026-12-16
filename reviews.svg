@@ -1,7 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="171" viewBox="0 0 960 171" role="img" font-family="Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="414" viewBox="0 0 960 414" role="img" font-family="Arial, sans-serif">
 <title>Packt</title>
 <defs><linearGradient id="ink"><stop stop-color="#9064fc"/><stop offset="1" stop-color="#61e2ff"/></linearGradient></defs>
-<rect x="0" y="0" width="960.00" height="171" rx="18" fill="#0b1121"/>
+<rect x="0" y="0" width="960.00" height="414" rx="18" fill="#0b1121"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="936" height="231" viewBox="0 0 600 148" role="img" aria-labelledby="title description" x="12" y="12">
+  <title id="title">Packt technical review process</title>
+  <desc id="description">Read the manuscript, test code examples, and return review notes.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1">
+      <stop stop-color="#101b32" />
+      <stop offset="1" stop-color="#0c101d" />
+    </linearGradient>
+    <linearGradient id="route" gradientUnits="userSpaceOnUse" x1="108" x2="492" y1="99" y2="99">
+      <stop stop-color="#67e8f9" />
+      <stop offset=".5" stop-color="#93c5fd" />
+      <stop offset="1" stop-color="#c4b5fd" />
+    </linearGradient>
+  </defs>
+  <style>
+    .pulse { opacity: 0; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .pulse { animation: handoff 6s ease-in-out infinite; }
+    }
+
+    @keyframes handoff {
+      0% { opacity: 0; transform: translateX(0); }
+      8%, 20% { opacity: 1; transform: translateX(0); }
+      36%, 48% { opacity: 1; transform: translateX(192px); }
+      64%, 76% { opacity: 1; transform: translateX(384px); }
+      88%, 100% { opacity: 0; transform: translateX(384px); }
+    }
+  </style>
+
+  <rect x=".5" y=".5" width="599" height="147" rx="15" fill="url(#panel)" stroke="#343e56" />
+  <path d="M108 99h384" fill="none" stroke="url(#route)" stroke-width="2" stroke-opacity=".48" />
+  <g stroke="#0e1424" stroke-width="2">
+    <circle cx="108" cy="99" r="5" fill="#67e8f9" />
+    <circle cx="300" cy="99" r="5" fill="#93c5fd" />
+    <circle cx="492" cy="99" r="5" fill="#c4b5fd" />
+  </g>
+  <g class="pulse">
+    <circle cx="108" cy="99" r="11" fill="#c4eaff" fill-opacity=".4" />
+    <circle cx="108" cy="99" r="4" fill="#f8fafc" />
+  </g>
+
+  <g fill="#121f34" stroke-width="1.25">
+    <rect x="85" y="19" width="46" height="36" rx="9" stroke="#67e8f9" />
+    <rect x="277" y="19" width="46" height="36" rx="9" stroke="#93c5fd" />
+    <rect x="469" y="19" width="46" height="36" rx="9" stroke="#c4b5fd" />
+  </g>
+  <g fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M101 28h9l5 5v13h-14z M110 28v5h5 M104 37h8 M104 41h6" stroke="#67e8f9" />
+    <path d="m294 32-5 5 5 5m6 0h8" stroke="#93c5fd" />
+    <path d="M483 29h18v12h-9l-5 4v-4h-4z M487 33h10m-10 4h7" stroke="#c4b5fd" />
+  </g>
+  <g fill="#f1f5ff" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="650">
+    <text x="108" y="79">Read manuscript</text>
+    <text x="300" y="79">Test code</text>
+    <text x="492" y="79">Return notes</text>
+  </g>
+  <text x="300" y="128" fill="#b6c4db" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15">Packt Publishing · Technical review</text>
+</svg>
+<g transform="translate(0 243)">
 <text x="34" y="44" font-size="28" fill="#f6f8ff" font-weight="700" text-anchor="start">Packt</text>
 <text x="926" y="86" font-size="18" fill="#61e2ff" font-weight="600" text-anchor="end">Commits · 90d</text>
 <text x="34" y="86" font-size="18" fill="#c1cbe0" font-weight="500" text-anchor="start">Project</text>
@@ -16,4 +76,5 @@
 <rect x="752" y="123" width="111.00" height="10" rx="5" fill="#273248"/>
 <rect x="752" y="123" width="111.00" height="10" rx="5" fill="url(#ink)"/>
 <text x="926" y="136" font-size="20" fill="#f6f8ff" font-weight="500" text-anchor="end">5</text>
+</g>
 </svg>
