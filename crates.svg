@@ -155,4 +155,5 @@
 <rect x="752" y="447" width="28.19" height="10" rx="5" fill="url(#ink)"/>
 <text x="926" y="460" font-size="20" fill="#f6f8ff" font-weight="500" text-anchor="end">16</text>
 </g>
+<rect x="1" y="1" width="958" height="761" rx="17" fill="none" stroke="#475975" stroke-width="2"/>
 </svg>
