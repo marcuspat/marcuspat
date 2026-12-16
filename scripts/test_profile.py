@@ -70,6 +70,39 @@ class ProfileTests(unittest.TestCase):
         self.assertIn("Visible", "".join(still.itertext()))
         self.assertFalse(any(n.get("visibility") == "hidden" for n in still.iter()))
 
+    def test_portfolio_retains_each_original_animation(self):
+        data = {
+            p.PROFILE: {"nameWithOwner": p.PROFILE},
+            "marcuspat/turbo-flow": {"stargazerCount": 27, "commits": 43},
+            "adventurewave-labs/turbo-rig": {"stargazerCount": 9},
+            "creandotumatrix-labs/.github": {},
+        }
+        cards = p.portfolio(data)
+        expected = {
+            "entry": "entry-points.svg",
+            "pipeline": "verb-chain.svg",
+            "sites": "ecosystem-sites.svg",
+            "organizations": "organizations.svg",
+        }
+        self.assertEqual(set(cards), set(expected) | {"hire"})
+
+        def motion(root):
+            return [(e.tag, e.attrib) for e in root.iter() if e.tag.startswith(p.SVG + "animate")]
+
+        for name, filename in expected.items():
+            with self.subTest(card=name):
+                original = motion(ET.parse(p.ART_DIR / filename))
+                self.assertTrue(original)
+                self.assertEqual(motion(ET.fromstring(cards[name])), original)
+        self.assertIn("@marcuspat  ·  2 public repositories", cards["entry"])
+        self.assertIn("Commits in 90 days  /  43", cards["pipeline"])
+        self.assertIn("Turbo Flow  ·  27", cards["sites"])
+        self.assertIn("Turbo Rig  ·  9", cards["sites"])
+        self.assertIn("creandotumatrix-labs   1", cards["organizations"])
+        del data["creandotumatrix-labs/.github"]
+        with self.assertRaisesRegex(ValueError, "Incomplete public"):
+            p.portfolio(data)
+
     def test_all_embeds_are_generated_or_recorded_demos(self):
         keys = {key for _, projects in p.PANELS.values() for key in projects}
         def mock_repos(owner, since):
@@ -79,11 +112,6 @@ class ProfileTests(unittest.TestCase):
                                     commits=0, latestRelease=None, primaryLanguage=None)
         with patch.object(p, "repositories", mock_repos):
             images = p.generate(datetime(2026, 1, 1, tzinfo=timezone.utc))
-        self.assertIn("creandotumatrix-labs   1", images["organizations"])
-        self.assertIn("Turbo Rig  ·  1", images["sites"])
-        self.assertIn("Commits in 90 days  /  0", images["pipeline"])
-        with self.assertRaisesRegex(ValueError, "Incomplete public"):
-            p.portfolio({})
         path = "profile/README.md" if p.PROFILE.endswith("/.github") else "README.md"
         readme = Path(path).read_text(encoding="utf-8")
         sources = re.findall(r"!\[[^\]]+\]\(([^)]+)\)", readme)
@@ -126,8 +154,6 @@ class ProfileTests(unittest.TestCase):
                 self.assertFalse(any(e.tag.startswith(p.SVG + "animate") for e in still.iter()))
                 if slug in p.PANELS:
                     self.assertIn(p.PANELS[slug][1][0].split("/")[1], image)
-                else:
-                    self.assertIn(slug, {"entry", "pipeline", "sites", "organizations"})
             self.assertNotRegex(image, r"<(?:image|script|foreignObject)|href=|@import|url\([^#]")
 
 
