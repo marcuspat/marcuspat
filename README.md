@@ -1,6 +1,10 @@
 <div align="center">
 
-[![Banner](assets/banner.svg)](https://github.com/marcuspat)
+![Marcus Patman — Public repositories, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/overview.svg)
+
+Every day, [GitHub Actions](https://github.com/marcuspat/marcuspat/blob/main/.github/workflows/profile.yml) runs [a Python script in this repository](https://github.com/marcuspat/marcuspat/blob/main/scripts/profile.py) that fetches public data from GitHub’s GraphQL API and generates every graphic on this page as an SVG.
+
+The [overview](https://github.com/marcuspat/marcuspat/blob/main/scripts/README.md) counts public repositories owned by @marcuspat, excluding forks. Commit totals cover all contributors on default branches over the last 90 days.
 
 **Los Angeles, CA · Principal Agentic & Platform Engineer**
 
@@ -14,33 +18,15 @@ I build autonomous multi-agent systems that let one engineer ship like a team.
 
 Technologies I’ve used in my projects
 
-[![Linux](https://img.shields.io/badge/-Linux-2b2b2b?style=flat-square&logo=linux&logoColor=FCC624)](https://www.kernel.org/)
-[![Rust](https://img.shields.io/badge/-Rust-2b2b2b?style=flat-square&logo=rust&logoColor=dea584)](https://www.rust-lang.org)
-[![Python](https://img.shields.io/badge/-Python-2b2b2b?style=flat-square&logo=python&logoColor=3776AB)](https://www.python.org)
-[![Shell](https://img.shields.io/badge/-Shell-2b2b2b?style=flat-square&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash)
-[![Docker](https://img.shields.io/badge/-Docker-2b2b2b?style=flat-square&logo=docker&logoColor=2496ED)](https://www.docker.com/)
-[![Kubernetes](https://img.shields.io/badge/-Kubernetes-2b2b2b?style=flat-square&logo=kubernetes&logoColor=326CE5)](https://kubernetes.io)
-[![AWS](assets/badge-aws.svg)](https://aws.amazon.com)
-[![GCP](https://img.shields.io/badge/-GCP-2b2b2b?style=flat-square&logo=googlecloud&logoColor=4285F4)](https://cloud.google.com)
+[Linux](https://www.kernel.org/) · [Rust](https://www.rust-lang.org) · [Python](https://www.python.org) · [Shell](https://www.gnu.org/software/bash) · [Docker](https://www.docker.com/) · [Kubernetes](https://kubernetes.io) · [AWS](https://aws.amazon.com) · [GCP](https://cloud.google.com)
 
-[![Terraform](https://img.shields.io/badge/-Terraform-2b2b2b?style=flat-square&logo=terraform&logoColor=7B42BC)](https://www.terraform.io)
-[![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2b2b2b?style=flat-square&logo=githubactions&logoColor=2088FF)](https://github.com/features/actions)
-[![ArgoCD](https://img.shields.io/badge/-ArgoCD-2b2b2b?style=flat-square&logo=argo&logoColor=EF7B4D)](https://argo-cd.readthedocs.io)
-[![Ansible](https://img.shields.io/badge/-Ansible-2b2b2b?style=flat-square&logo=ansible&logoColor=EE0000)](https://www.ansible.com/)
-[![GitLab CI](https://img.shields.io/badge/-GitLab%20CI-2b2b2b?style=flat-square&logo=gitlab&logoColor=FC6D26)](https://docs.gitlab.com/ci/)
-[![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-2b2b2b?style=flat-square&logo=postgresql&logoColor=4169E1)](https://www.postgresql.org/)
+[Terraform](https://www.terraform.io) · [GitHub Actions](https://github.com/features/actions) · [ArgoCD](https://argo-cd.readthedocs.io) · [Ansible](https://www.ansible.com/) · [GitLab CI](https://docs.gitlab.com/ci/) · [PostgreSQL](https://www.postgresql.org/)
 
-[![Claude](https://img.shields.io/badge/-Claude-2b2b2b?style=flat-square&logo=anthropic&logoColor=d4a27f)](https://claude.ai)
-[![ChatGPT](assets/badge-chatgpt.svg)](https://chatgpt.com/)
-[![MCP](https://img.shields.io/badge/-MCP-2b2b2b?style=flat-square&logo=modelcontextprotocol&logoColor=white)](https://modelcontextprotocol.io/)
-[![Grafana](https://img.shields.io/badge/-Grafana-2b2b2b?style=flat-square&logo=grafana&logoColor=F46800)](https://grafana.com/)
+[Claude](https://claude.ai) · [ChatGPT](https://chatgpt.com/) · [MCP](https://modelcontextprotocol.io/) · [Grafana](https://grafana.com/)
 
-### [![Hire Me](assets/hire-me.svg)](https://marcuspatman.space)
+### [Hire Me](https://marcuspatman.space)
 
-[![Stars](https://img.shields.io/github/stars/marcuspat?style=flat-square&color=2b2b2b&logo=github&logoColor=white&label=Stars)](https://github.com/marcuspat?tab=repositories&sort=stargazers)
-[![Crates](https://img.shields.io/badge/Crates.io-Rust_crates-2b2b2b?style=flat-square&logo=rust&logoColor=dea584)](https://crates.io/users/marcuspat)
-[![Contributions](https://img.shields.io/badge/Contributions-2b2b2b?style=flat-square&logo=github&logoColor=white)](https://github.com/marcuspat)
-[![Website](https://img.shields.io/badge/Website-marcuspatman.space-2b2b2b?style=flat-square)](https://marcuspatman.space)
+[Stars](https://github.com/marcuspat?tab=repositories&sort=stargazers) · [Crates](https://crates.io/users/marcuspat) · [Contributions](https://github.com/marcuspat) · [Website](https://marcuspatman.space)
 
 `Autonomous Agent Orchestration` · `Multi-Agent Swarm Coordination` · `Cloud-Native Infrastructure` · `Rust Systems Tooling`
 
@@ -55,9 +41,7 @@ Technologies I’ve used in my projects
 
 ## Choose your entry point
 
-<p align="center">
-  <img src="assets/entry-points.svg" width="840" alt="One portfolio, many ways in — routes from a single intent to gate AI code, operate agents safely, scan secrets, install Rust tooling, see the live SaaS, weigh the evidence.">
-</p>
+[Portfolio map](assets/entry-points.svg)
 
 One portfolio, many ways in — start with the problem you want to solve. Every "Start here" is something you can actually open: a public repo, a live site, or a `cargo install`.
 
@@ -73,29 +57,21 @@ One portfolio, many ways in — start with the problem you want to solve. Every 
 
 `Gate` · `Map` · `Remember` · `Ship` · `Operate` — gate the diff (turbo-flow), map the codebase (codescope), remember across sessions (turbo-brain v2), ship the tool (7 crates), operate the product (Ancuria).
 
-<p align="center">
-  <img src="assets/verb-chain.svg" width="840" alt="Five stations in one pipeline: Gate the diff (turbo-flow), Map the codebase (codescope), Remember across sessions (turbo-brain v2), Ship the tool (7 crates), Operate the product (Ancuria).">
-</p>
-
----
-
-<p align="center">
-  <img src="assets/turbo-rig-analytics.jpg" alt="Turbo Rig Analytics — commit pipeline overview" width="840">
-</p>
+[Pipeline diagram](assets/verb-chain.svg) · [Turbo Rig analytics screenshot](assets/turbo-rig-analytics.jpg)
 
 ## The Turbo Rig Stack — A DevOps Tool for AI Coding Agents
 
-<p align="center">
-  <img src="assets/turbo-rig-stack.svg" width="840" alt="Turbo Rig — a DevOps tool for AI coding agents: Triangle + Spine + Loop, builder, reviewer and reserve lanes on a constitution spine, inside the loop. Cross-model gate, fail-closed verdicts, merge stays human.">
-</p>
+![Turbo Rig — Releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/rig.svg)
+
+[Turbo Rig architecture diagram](https://github.com/marcuspat/marcuspat/blob/main/assets/turbo-rig-stack.svg)
 
 [**Turbo Rig Kit**](https://github.com/adventurewave-labs/turbo-rig) is the public release of Turbo Rig, a DevOps tool for AI coding agents. It uses isolated Git worktrees, independent cross-model review, and a fail-closed gate. Humans control merges. The builder, reviewer, and reserve work under a shared constitution, with git-versioned memory and scheduled automations.
 
-| Repository | Stars | Forks | Latest release | Languages | Purpose |
-|---|---|---|---|---|---|
-| [**turbo-rig**](https://github.com/adventurewave-labs/turbo-rig) | [![Stars for turbo-rig](https://img.shields.io/github/stars/adventurewave-labs/turbo-rig?style=flat-square)](https://github.com/adventurewave-labs/turbo-rig) | [![Forks for turbo-rig](https://img.shields.io/github/forks/adventurewave-labs/turbo-rig?style=flat-square)](https://github.com/adventurewave-labs/turbo-rig/forks) | [![Latest release for turbo-rig](https://img.shields.io/github/v/release/adventurewave-labs/turbo-rig?style=flat-square)](https://github.com/adventurewave-labs/turbo-rig/releases/latest) | Shell / Python | The open-source kit for setting up isolated work, review gates, and session handoffs in your own repo. |
-| [**gate-run**](https://github.com/adventurewave-labs/gate-run) | [![Stars for gate-run](https://img.shields.io/github/stars/adventurewave-labs/gate-run?style=flat-square)](https://github.com/adventurewave-labs/gate-run) | [![Forks for gate-run](https://img.shields.io/github/forks/adventurewave-labs/gate-run?style=flat-square)](https://github.com/adventurewave-labs/gate-run/forks) | [![Latest release for gate-run](https://img.shields.io/github/v/release/adventurewave-labs/gate-run?style=flat-square)](https://github.com/adventurewave-labs/gate-run/releases/latest) | Rust | Ships `gate-run` to run a follow-up action only after a gate succeeds, and `strand` to detect commits left behind by an early merge. |
-| [**Turbo Brain v2**](https://github.com/adventurewave-labs/turbo-brain-v2) (private) | Private | Private | Private | Python / Shell | A Git-backed Markdown vault that serves project context over read-only MCP. |
+| Repository | Languages | Purpose |
+|---|---|---|
+| [**turbo-rig**](https://github.com/adventurewave-labs/turbo-rig) | Shell / Python | The open-source kit for setting up isolated work, review gates, and session handoffs in your own repo. |
+| [**gate-run**](https://github.com/adventurewave-labs/gate-run) | Rust | Ships `gate-run` to run a follow-up action only after a gate succeeds, and `strand` to detect commits left behind by an early merge. |
+| [**Turbo Brain v2**](https://github.com/adventurewave-labs/turbo-brain-v2) (private) | Python / Shell | A Git-backed Markdown vault that serves project context over read-only MCP. |
 
 [Turbo Rig website](https://turbo-rig.com) · [Architecture deep dive](https://turbo-rig-deep-dive.vercel.app) · [Interactive 3D deep dive](https://turbo-rig-deep-dive-3d.vercel.app)
 
@@ -103,26 +79,20 @@ One portfolio, many ways in — start with the problem you want to solve. Every 
 
 ## The Turbo-Flow Stack — A Developer Tool for AI-Written Code
 
-<p align="center">
-  <img src="assets/turbo-flow-stack.svg" width="840" alt="Turbo Flow — a developer tool, the rules layer: a builder from any family runs free deterministic checks, a reviewer from a different model family gates the change, the verdict flips REVISE to APPROVED, and only a human merges to main.">
-</p>
+![Turbo Flow — Releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/flow.svg)
 
-| Tool | Stars | Lang | Purpose |
-|---|---|---|---|
-| [turbo-flow](https://github.com/marcuspat/turbo-flow) | ![](https://img.shields.io/github/stars/marcuspat/turbo-flow?style=flat-square&label=%E2%AD%90) | Shell / Python | A developer tool — the rules layer for AI-written code (rig-lite): a fail-closed cross-model review gate, a written constitution, git-versioned memory, worktree isolation, secrets. Any harness, any repo. v1–4 were the agentic dev environment — 215+ MCP tools via [Ruflo v3.5](https://github.com/ruvnet/ruflo) by [ruvnet](https://github.com/ruvnet). Site: [turboflow.online](https://www.turboflow.online) |
-| [turbo-flow-wizard](https://github.com/adventurewave-labs/turbo-flow-wizard) | ![](https://img.shields.io/github/stars/adventurewave-labs/turbo-flow-wizard?style=flat-square&label=%E2%AD%90) | Shell | Guided Interactive generator for project-specific CLAUDE.md configs. 12 app types, 7 methodologies, 19 feature sets. |
-| [loopgen](https://github.com/adventurewave-labs/loopgen-rs) | ![](https://img.shields.io/github/stars/adventurewave-labs/loopgen-rs?style=flat-square&label=%E2%AD%90) | Rust | Agentic loops for Claude Code — wizard, TOML configs, bash export, LOOP_STATUS protocol. Published on [crates.io](https://crates.io/crates/loopgen). |
-| [turbo-brain-v2](https://github.com/adventurewave-labs/turbo-brain-v2) | — | Python / Shell | Owned knowledge vault for the agent stack — plain markdown in git, served read-only over MCP (`brain_search`, `brain_context`, `brain_verify`) to Claude Code, Cowork and Turbo Rig. Daily no-model triage, weekly budget-capped distill, monthly sweeps; every fact carries provenance citations agents can re-verify. *Private repo — v1.2.0.* |
+[Turbo Flow architecture diagram](https://github.com/marcuspat/marcuspat/blob/main/assets/turbo-flow-stack.svg)
+
+| Tool | Lang | Purpose |
+|---|---|---|
+| [turbo-flow](https://github.com/marcuspat/turbo-flow) | Shell / Python | A developer tool — the rules layer for AI-written code (rig-lite): a fail-closed cross-model review gate, a written constitution, git-versioned memory, worktree isolation, secrets. Any harness, any repo. v1–4 were the agentic dev environment — 215+ MCP tools via [Ruflo v3.5](https://github.com/ruvnet/ruflo) by [ruvnet](https://github.com/ruvnet). Site: [turboflow.online](https://www.turboflow.online) |
+| [turbo-flow-wizard](https://github.com/adventurewave-labs/turbo-flow-wizard) | Shell | Guided Interactive generator for project-specific CLAUDE.md configs. 12 app types, 7 methodologies, 19 feature sets. |
+| [loopgen](https://github.com/adventurewave-labs/loopgen-rs) | Rust | Agentic loops for Claude Code — wizard, TOML configs, bash export, LOOP_STATUS protocol. Published on [crates.io](https://crates.io/crates/loopgen). |
+| [turbo-brain-v2](https://github.com/adventurewave-labs/turbo-brain-v2) | Python / Shell | Owned knowledge vault for the agent stack — plain markdown in git, served read-only over MCP (`brain_search`, `brain_context`, `brain_verify`) to Claude Code, Cowork and Turbo Rig. Daily no-model triage, weekly budget-capped distill, monthly sweeps; every fact carries provenance citations agents can re-verify. *Private repo — v1.2.0.* |
 
 ### In motion
 
-| [<img src="https://raw.githubusercontent.com/marcuspat/marcuspat/main/demos/turbo-flow-demo.gif" width="420" alt="turbo-flow running the real codespace_setup.sh chain, then a live tmux tour and claude launch">](https://github.com/marcuspat/turbo-flow) | [<img src="https://raw.githubusercontent.com/marcuspat/marcuspat/main/demos/turbo-flow-wizard-demo.gif" width="420" alt="turbo-flow-wizard generating a CLAUDE.pre from a live Q&A session">](https://github.com/adventurewave-labs/turbo-flow-wizard) |
-|:---:|:---:|
-| *turbo-flow — real install, real tmux workspace, real claude launch* | *turbo-flow-wizard — interactive CLAUDE.md generator* |
-
-| [<img src="https://raw.githubusercontent.com/adventurewave-labs/loopgen-rs/main/demo.gif" width="650" alt="loopgen driving an agentic loop with --dry-run">](https://github.com/adventurewave-labs/loopgen-rs) |
-|:---:|
-| *loopgen — agentic loops for Claude Code: wizard, TOML, bash export* |
+[Turbo Flow installation](https://raw.githubusercontent.com/marcuspat/marcuspat/main/demos/turbo-flow-demo.gif) · [Wizard walkthrough](https://raw.githubusercontent.com/marcuspat/marcuspat/main/demos/turbo-flow-wizard-demo.gif) · [Loopgen dry run](https://raw.githubusercontent.com/adventurewave-labs/loopgen-rs/main/demo.gif)
 
 ---
 
@@ -130,18 +100,18 @@ One portfolio, many ways in — start with the problem you want to solve. Every 
 
 Not just infrastructure — I ship complete products. [**Ancuria**](https://ancuria.com) is a real-estate intelligence SaaS I built and operate in production for the Mexican market: subscription billing with Mexican payments end-to-end (card, SPEI, and cash via Conekta, plus CFDI invoicing), multi-tenant team management with role-based access control, a three-level AI assistant that drafts listings in Spanish and English and answers client chats, RADAR — four financial calculators over 45+ daily market indicators — and a CRM that fills itself while agents sell. Bilingual (ES/EN), installable PWA, dark mode, web push. Free tier with unlimited listings; paid plans $249–$699 MXN/month.
 
-| Tool | Stars | Lang | Purpose |
-|---|---|---|---|
-| [**ancuria.com**](https://ancuria.com) | — | — | The live product — registrations, listings, AI assistant, RADAR quotes, and payments in production. *Private codebase — 399 merged PRs as of Sept 2026.* |
-| [**Deep-dive**](https://ancuria-deep-dive.vercel.app) | — | — | Technical walkthrough: publish once → the agent network → AI descriptions → RADAR quotes → close. |
-| [**Deep-dive 3D**](https://ancuria-deep-dive-3d.vercel.app) | — | — | The platform as an explorable 3D scene. |
-| [**ChatGPT plugin**](https://chatgpt.com/plugins/plugin_asdk_app_6add634eed0481919dbf3a1a5b6a26c8) | — | — | Ancuria's MCP tools, published in the ChatGPT plugin directory — property and market data answered inside ChatGPT. |
+| Tool | Lang | Purpose |
+|---|---|---|
+| [**ancuria.com**](https://ancuria.com) | — | The live product — registrations, listings, AI assistant, RADAR quotes, and payments in production. *Private codebase — 399 merged PRs as of Sept 2026.* |
+| [**Deep-dive**](https://ancuria-deep-dive.vercel.app) | — | Technical walkthrough: publish once → the agent network → AI descriptions → RADAR quotes → close. |
+| [**Deep-dive 3D**](https://ancuria-deep-dive-3d.vercel.app) | — | The platform as an explorable 3D scene. |
+| [**ChatGPT plugin**](https://chatgpt.com/plugins/plugin_asdk_app_6add634eed0481919dbf3a1a5b6a26c8) | — | Ancuria's MCP tools, published in the ChatGPT plugin directory — property and market data answered inside ChatGPT. |
 
 ### In motion
 
 <div align="center">
 
-<a href="https://ancuria.com"><img src="https://raw.githubusercontent.com/marcuspat/marcuspat/main/demos/ancuria-demo.gif" width="650" alt="Ancuria — a new user logs in on ancuria.com and tours the app: listing detail, Market Intelligence, RADAR payment-plan quoter, plans"></a>
+[Watch the Ancuria walkthrough](https://raw.githubusercontent.com/marcuspat/marcuspat/main/demos/ancuria-demo.gif)
 
 *Ancuria — a brand-new user on the live product: login, listing detail, Market Intelligence, the RADAR payment-plan quoter, plans*
 
@@ -153,29 +123,19 @@ Next.js 16 · React 19 · Prisma · PostgreSQL · Conekta · Banxico
 
 ## Developer Tooling
 
-<p align="center">
-  <img src="assets/developer-tooling.svg" width="840" alt="Developer tooling in Rust: Sentinel sweeps a radar for live system inspection, netrain rains packets with threat detection, cargo-forge stamps projects from typed templates.">
-</p>
+![Developer tooling — Releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/tools.svg)
 
-| Tool | Stars | Lang | Purpose |
-|---|---|---|---|
-| [cargo-forge](https://github.com/marcuspat/cargo-forge) | ![](https://img.shields.io/github/stars/marcuspat/cargo-forge?style=flat-square&label=%E2%AD%90) | Rust | Rust project generator — 7 typed templates: CLI, API server, WebAssembly, game engine, embedded. |
-| [netrain](https://github.com/marcuspat/netrain) | ![](https://img.shields.io/github/stars/marcuspat/netrain?style=flat-square&label=%E2%AD%90) | Rust | Matrix-style network packet monitor — real-time DDoS and port-scan detection in the terminal. |
-| [Sentinel](https://github.com/marcuspat/Sentinel) | ![](https://img.shields.io/github/stars/marcuspat/Sentinel?style=flat-square&label=%E2%AD%90) | Rust | Safe agentic sysadmin — file operations, process control, network inspection with human-in-the-loop guardrails. |
+[Tooling diagram](assets/developer-tooling.svg)
+
+| Tool | Lang | Purpose |
+|---|---|---|
+| [cargo-forge](https://github.com/marcuspat/cargo-forge) | Rust | Rust project generator — 7 typed templates: CLI, API server, WebAssembly, game engine, embedded. |
+| [netrain](https://github.com/marcuspat/netrain) | Rust | Matrix-style network packet monitor — real-time DDoS and port-scan detection in the terminal. |
+| [Sentinel](https://github.com/marcuspat/Sentinel) | Rust | Safe agentic sysadmin — file operations, process control, network inspection with human-in-the-loop guardrails. |
 
 ### In motion
 
-<div align="center">
-
-<a href="https://github.com/marcuspat/netrain"><img src="https://raw.githubusercontent.com/marcuspat/netrain/main/demo.gif" width="650" alt="netrain — live packet log, threat detection, and hex dump in the terminal"></a>
-
-*netrain — live packet monitor with threat detection*
-
-</div>
-
-| [<img src="https://raw.githubusercontent.com/marcuspat/Sentinel/main/demo.gif" width="420" height="412" alt="Sentinel listing capabilities and the deny-by-default policy">](https://github.com/marcuspat/Sentinel) | [<img src="https://raw.githubusercontent.com/marcuspat/cargo-forge/main/demo.gif" width="420" height="412" alt="cargo-forge scaffolding a new Rust project from a typed template">](https://github.com/marcuspat/cargo-forge) |
-|:---:|:---:|
-| *Sentinel — safe agentic sysadmin* | *cargo-forge — interactive Rust project generator* |
+[Netrain packet monitor](https://raw.githubusercontent.com/marcuspat/netrain/main/demo.gif) · [Sentinel capabilities](https://raw.githubusercontent.com/marcuspat/Sentinel/main/demo.gif) · [Cargo Forge project generator](https://raw.githubusercontent.com/marcuspat/cargo-forge/main/demo.gif)
 
 More tooling — `secret-scan`, `codescope`, and the rest of the lab — lives at [adventurewave-labs](https://github.com/adventurewave-labs).
 
@@ -183,9 +143,9 @@ More tooling — `secret-scan`, `codescope`, and the rest of the lab — lives a
 
 ### Lab / Demos
 
-<p align="center">
-  <img src="assets/lab-demos.svg" width="840" alt="The lab: experiments bubble up, flow through gitops, golden path, SRE pipeline and cost audit themes, and ship as live demos in the browser.">
-</p>
+![Lab projects — Releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/lab.svg)
+
+[Lab diagram](assets/lab-demos.svg)
 
 Experiments, proofs of concept, and agentic demos.
 
@@ -204,46 +164,44 @@ Experiments, proofs of concept, and agentic demos.
 
 ## Published Rust Crates
 
-<p align="center">
-  <img src="assets/published-crates.svg" width="840" alt="Seven crates on a conveyor — netrain, k8s-netinspect, cargocrypt, secretscan, file-hasher, cargo-forge, loopgen — rolling off the line onto crates.io.">
-</p>
+![Rust projects — Releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/crates.svg)
 
-7 crates on crates.io — download counts below update automatically.
+[Crate overview](assets/published-crates.svg) · [Downloads on crates.io](https://crates.io/users/marcuspat)
+
+GitHub release tags refer to the source repositories. The crates `secretscan` and `loopgen` come from `secret-scan` and `loopgen-rs`.
 
 ### Networking & Observability
 
-| Crate | Downloads | Purpose |
-|---|---|---|
-| [netrain](https://crates.io/crates/netrain) | ![](https://img.shields.io/crates/d/netrain?style=flat-square&label=%E2%86%93) | Matrix-style network packet monitor with IP tracking and threat detection |
-| [k8s-netinspect](https://crates.io/crates/k8s-netinspect) | ![](https://img.shields.io/crates/d/k8s-netinspect?style=flat-square&label=%E2%86%93) | Minimal Kubernetes network inspection — CNI and pod connectivity |
+| Crate | Purpose |
+|---|---|
+| [netrain](https://crates.io/crates/netrain) | Matrix-style network packet monitor with IP tracking and threat detection |
+| [k8s-netinspect](https://crates.io/crates/k8s-netinspect) | Minimal Kubernetes network inspection — CNI and pod connectivity |
 
 ### Security & Cryptography
 
-| Crate | Downloads | Purpose |
-|---|---|---|
-| [cargocrypt](https://crates.io/crates/cargocrypt) | ![](https://img.shields.io/crates/d/cargocrypt?style=flat-square&label=%E2%86%93) | Zero-config cryptographic operations for Rust projects |
-| [secretscan](https://crates.io/crates/secretscan) | ![](https://img.shields.io/crates/d/secretscan?style=flat-square&label=%E2%86%93) | Blazing-fast secret scanner for codebases -- AWS keys, GitHub tokens, API secrets |
+| Crate | Purpose |
+|---|---|
+| [cargocrypt](https://crates.io/crates/cargocrypt) | Zero-config cryptographic operations for Rust projects |
+| [secretscan](https://crates.io/crates/secretscan) | Blazing-fast secret scanner for codebases -- AWS keys, GitHub tokens, API secrets |
 
 ### Utilities
 
-| Crate | Downloads | Purpose |
-|---|---|---|
-| [file-hasher](https://crates.io/crates/file-hasher) | ![](https://img.shields.io/crates/d/file-hasher?style=flat-square&label=%E2%86%93) | Fast SHA256 / SHA1 / MD5 file hashing CLI with progress output |
-| [cargo-forge](https://crates.io/crates/cargo-forge) | ![](https://img.shields.io/crates/d/cargo-forge?style=flat-square&label=%E2%86%93) | Rust project generator -- 7 typed templates for CLI, API server, WebAssembly, game engine, embedded |
+| Crate | Purpose |
+|---|---|
+| [file-hasher](https://crates.io/crates/file-hasher) | Fast SHA256 / SHA1 / MD5 file hashing CLI with progress output |
+| [cargo-forge](https://crates.io/crates/cargo-forge) | Rust project generator -- 7 typed templates for CLI, API server, WebAssembly, game engine, embedded |
 
 ### Agent Tooling
 
-| Crate | Downloads | Purpose |
-|---|---|---|
-| [loopgen](https://crates.io/crates/loopgen) | ![](https://img.shields.io/crates/d/loopgen?style=flat-square&label=%E2%86%93) | Agentic loops for Claude Code — wizard, TOML configs, bash export, LOOP_STATUS protocol |
+| Crate | Purpose |
+|---|---|
+| [loopgen](https://crates.io/crates/loopgen) | Agentic loops for Claude Code — wizard, TOML configs, bash export, LOOP_STATUS protocol |
 
 ---
 
 ## Ecosystem Sites
 
-<p align="center">
-  <img src="assets/ecosystem-sites.svg" width="840" alt="The ecosystem as a rail line with seven stops: adventurewavelabs.space, turboflow.online, turbo-rig.com, agenticplatformengineering.com, adventureonthewave.com, creandotumatrix.com, ancuria.mx.">
-</p>
+[Ecosystem map](assets/ecosystem-sites.svg)
 
 - [adventurewavelabs.space](https://www.adventurewavelabs.space) — Adventure Wave Labs: the research lab behind Turbo Flow and Turbo Rig, with its labs, initiatives, and repos
 - [turboflow.online](https://www.turboflow.online) — Turbo Flow: the developer tool / rules layer for AI-written code (open source, bilingual EN/ES)
@@ -259,9 +217,9 @@ Experiments, proofs of concept, and agentic demos.
 
 I've reviewed seven titles for Packt Publishing since 2020, with two print credits. I read manuscripts, test code examples, and send technical feedback to editors.
 
-<p align="center">
-  <img src="assets/packt-review-process.svg" width="600" alt="Technical review process: read the manuscript, test code examples, and return review notes.">
-</p>
+![Packt — Releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/reviews.svg)
+
+[Review process diagram](assets/packt-review-process.svg)
 
 **Latest published title** · [**Claude Beyond the Prompt**](https://www.amazon.com/Claude-Beyond-Prompt-reusable-workflows-ebook/dp/B0H7HXWTLJ) · November 23, 2026
 
@@ -275,18 +233,14 @@ I've reviewed seven titles for Packt Publishing since 2020, with two print credi
 |---|---|---|
 | Stars | Attention | Installs, retention, or production use |
 | Crate downloads | Install events | Unique users — CI runs and reinstalls are counted |
-| Demo GIFs | A real run of the workload shown | Anything beyond that workload |
-| *Private repo — beta* badges | Honest current status | Shipping software, yet |
-
-Every demo GIF on this page is a recording of a real run — the turbo-flow install, the netrain packet log, the Ancuria user tour — not a mockup. Star and download counts are live shields, not curated claims. Repo links and the pinned set verified against the GitHub API **October 26, 2026 UTC**.
+| Linked demos | A real run of the workload shown | Anything beyond that workload |
+| Commits | Default-branch history across contributors | Individual output or usage |
 
 ---
 
 ## Organizations
 
-<p align="center">
-  <img src="assets/organizations.svg" width="840" alt="How we are organized: marcuspat at the root; adventurewave-labs for open-source tooling (turbo-flow, codescope, secret-scan, loopgen); creandotumatrix-labs for agentic AI and cloud-native work in Latin America.">
-</p>
+[Organization map](assets/organizations.svg)
 
 | Org | Focus |
 |---|---|
