@@ -1,8 +1,8 @@
 <div align="center">
 
-![Marcus Patman — Public repositories, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/overview.svg)
+![Marcus Patman — Public repositories, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/overview.svg?v=3)
 
-Every day, [GitHub Actions](https://github.com/marcuspat/marcuspat/blob/main/.github/workflows/profile.yml) runs [a Python script in this repository](https://github.com/marcuspat/marcuspat/blob/main/scripts/profile.py) that fetches public data from GitHub’s GraphQL API and generates every graphic on this page as an SVG.
+Every day, [GitHub Actions](https://github.com/marcuspat/marcuspat/blob/main/.github/workflows/profile.yml) runs [a Python script in this repository](https://github.com/marcuspat/marcuspat/blob/main/scripts/profile.py) that fetches public data from GitHub’s GraphQL API and builds the animated SVGs. The embedded demos are recordings of actual runs.
 
 The [overview](https://github.com/marcuspat/marcuspat/blob/main/scripts/README.md) counts public repositories owned by @marcuspat, excluding forks. Commit totals cover all contributors on default branches over the last 90 days.
 
@@ -24,7 +24,7 @@ Technologies I’ve used in my projects
 
 [Claude](https://claude.ai) · [ChatGPT](https://chatgpt.com/) · [MCP](https://modelcontextprotocol.io/) · [Grafana](https://grafana.com/)
 
-### [Hire Me](https://marcuspatman.space)
+### [![Hire Me — Marcus Patman](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/hire.svg?v=3)](https://marcuspatman.space)
 
 [Stars](https://github.com/marcuspat?tab=repositories&sort=stargazers) · [Crates](https://crates.io/users/marcuspat) · [Contributions](https://github.com/marcuspat) · [Website](https://marcuspatman.space)
 
@@ -41,7 +41,7 @@ Technologies I’ve used in my projects
 
 ## Choose your entry point
 
-[Portfolio map](assets/entry-points.svg)
+![Portfolio map from engineering goals to projects](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/entry.svg?v=3)
 
 One portfolio, many ways in — start with the problem you want to solve. Every "Start here" is something you can actually open: a public repo, a live site, or a `cargo install`.
 
@@ -57,11 +57,13 @@ One portfolio, many ways in — start with the problem you want to solve. Every 
 
 `Gate` · `Map` · `Remember` · `Ship` · `Operate` — gate the diff (turbo-flow), map the codebase (codescope), remember across sessions (turbo-brain v2), ship the tool (7 crates), operate the product (Ancuria).
 
-[Pipeline diagram](assets/verb-chain.svg) · [Turbo Rig analytics screenshot](assets/turbo-rig-analytics.jpg)
+![Gate, map, remember, ship and operate with recent Turbo Flow activity](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/pipeline.svg?v=3)
+
+[Turbo Rig analytics screenshot](assets/turbo-rig-analytics.jpg)
 
 ## The Turbo Rig Stack — A DevOps Tool for AI Coding Agents
 
-![Turbo Rig — animated review loop and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/rig.svg)
+![Turbo Rig — animated review loop and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/rig.svg?v=3)
 
 [Turbo Rig architecture diagram](https://github.com/marcuspat/marcuspat/blob/main/assets/turbo-rig-stack.svg)
 
@@ -79,7 +81,7 @@ One portfolio, many ways in — start with the problem you want to solve. Every 
 
 ## The Turbo-Flow Stack — A Developer Tool for AI-Written Code
 
-![Turbo Flow — animated review workflow and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/flow.svg)
+![Turbo Flow — animated review workflow and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/flow.svg?v=3)
 
 [Turbo Flow architecture diagram](https://github.com/marcuspat/marcuspat/blob/main/assets/turbo-flow-stack.svg)
 
@@ -92,7 +94,11 @@ One portfolio, many ways in — start with the problem you want to solve. Every 
 
 ### In motion
 
-[Turbo Flow installation](https://raw.githubusercontent.com/marcuspat/marcuspat/main/demos/turbo-flow-demo.gif) · [Wizard walkthrough](https://raw.githubusercontent.com/marcuspat/marcuspat/main/demos/turbo-flow-wizard-demo.gif) · [Loopgen dry run](https://raw.githubusercontent.com/adventurewave-labs/loopgen-rs/main/demo.gif)
+| ![Turbo Flow installation](https://raw.githubusercontent.com/marcuspat/marcuspat/main/demos/turbo-flow-demo.gif) | ![Wizard walkthrough](https://raw.githubusercontent.com/marcuspat/marcuspat/main/demos/turbo-flow-wizard-demo.gif) |
+|:---:|:---:|
+| [Turbo Flow installation](https://raw.githubusercontent.com/marcuspat/marcuspat/main/demos/turbo-flow-demo.gif) | [Wizard walkthrough](https://raw.githubusercontent.com/marcuspat/marcuspat/main/demos/turbo-flow-wizard-demo.gif) |
+
+![Loopgen dry run](https://raw.githubusercontent.com/adventurewave-labs/loopgen-rs/main/demo.gif)
 
 ---
 
@@ -111,7 +117,7 @@ Not just infrastructure — I ship complete products. [**Ancuria**](https://ancu
 
 <div align="center">
 
-[Watch the Ancuria walkthrough](https://raw.githubusercontent.com/marcuspat/marcuspat/main/demos/ancuria-demo.gif)
+![Watch the Ancuria walkthrough](https://raw.githubusercontent.com/marcuspat/marcuspat/main/demos/ancuria-demo.gif)
 
 *Ancuria — a brand-new user on the live product: login, listing detail, Market Intelligence, the RADAR payment-plan quoter, plans*
 
@@ -123,7 +129,7 @@ Next.js 16 · React 19 · Prisma · PostgreSQL · Conekta · Banxico
 
 ## Developer Tooling
 
-![Developer tooling — animated tool demos and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/tools.svg)
+![Developer tooling — animated tool demos and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/tools.svg?v=3)
 
 [Tooling diagram](assets/developer-tooling.svg)
 
@@ -135,7 +141,11 @@ Next.js 16 · React 19 · Prisma · PostgreSQL · Conekta · Banxico
 
 ### In motion
 
-[Netrain packet monitor](https://raw.githubusercontent.com/marcuspat/netrain/main/demo.gif) · [Sentinel capabilities](https://raw.githubusercontent.com/marcuspat/Sentinel/main/demo.gif) · [Cargo Forge project generator](https://raw.githubusercontent.com/marcuspat/cargo-forge/main/demo.gif)
+![Netrain packet monitor](https://raw.githubusercontent.com/marcuspat/netrain/main/demo.gif)
+
+| ![Sentinel capabilities](https://raw.githubusercontent.com/marcuspat/Sentinel/main/demo.gif) | ![Cargo Forge project generator](https://raw.githubusercontent.com/marcuspat/cargo-forge/main/demo.gif) |
+|:---:|:---:|
+| [Sentinel capabilities](https://raw.githubusercontent.com/marcuspat/Sentinel/main/demo.gif) | [Cargo Forge project generator](https://raw.githubusercontent.com/marcuspat/cargo-forge/main/demo.gif) |
 
 More tooling — `secret-scan`, `codescope`, and the rest of the lab — lives at [adventurewave-labs](https://github.com/adventurewave-labs).
 
@@ -143,7 +153,7 @@ More tooling — `secret-scan`, `codescope`, and the rest of the lab — lives a
 
 ### Lab / Demos
 
-![Lab projects — animated lab pipeline and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/lab.svg)
+![Lab projects — animated lab pipeline and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/lab.svg?v=3)
 
 [Lab diagram](assets/lab-demos.svg)
 
@@ -164,7 +174,7 @@ Experiments, proofs of concept, and agentic demos.
 
 ## Published Rust Crates
 
-![Rust projects — animated crate conveyor and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/crates.svg)
+![Rust projects — animated crate conveyor and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/crates.svg?v=3)
 
 [Crate overview](assets/published-crates.svg) · [Downloads on crates.io](https://crates.io/users/marcuspat)
 
@@ -201,7 +211,7 @@ GitHub release tags refer to the source repositories. The crates `secretscan` an
 
 ## Ecosystem Sites
 
-[Ecosystem map](assets/ecosystem-sites.svg)
+![Seven ecosystem sites with Turbo Flow and Turbo Rig stars](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/sites.svg?v=3)
 
 - [adventurewavelabs.space](https://www.adventurewavelabs.space) — Adventure Wave Labs: the research lab behind Turbo Flow and Turbo Rig, with its labs, initiatives, and repos
 - [turboflow.online](https://www.turboflow.online) — Turbo Flow: the developer tool / rules layer for AI-written code (open source, bilingual EN/ES)
@@ -217,7 +227,7 @@ GitHub release tags refer to the source repositories. The crates `secretscan` an
 
 I've reviewed seven titles for Packt Publishing since 2020, with two print credits. I read manuscripts, test code examples, and send technical feedback to editors.
 
-![Packt — animated review steps and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/reviews.svg)
+![Packt — animated review steps and GitHub releases, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/reviews.svg?v=3)
 
 [Review process diagram](assets/packt-review-process.svg)
 
@@ -233,14 +243,14 @@ I've reviewed seven titles for Packt Publishing since 2020, with two print credi
 |---|---|---|
 | Stars | Attention | Installs, retention, or production use |
 | Crate downloads | Install events | Unique users — CI runs and reinstalls are counted |
-| Linked demos | A real run of the workload shown | Anything beyond that workload |
+| Recorded demos | A real run of the workload shown | Anything beyond that workload |
 | Commits | Default-branch history across contributors | Individual output or usage |
 
 ---
 
 ## Organizations
 
-[Organization map](assets/organizations.svg)
+![Marcus Patman and both labs with public repository counts](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/organizations.svg?v=3)
 
 | Org | Focus |
 |---|---|

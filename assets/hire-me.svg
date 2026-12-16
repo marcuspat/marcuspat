@@ -21,11 +21,11 @@
   <style>
     .sweep { opacity: 0; }
     @media (prefers-reduced-motion: no-preference) {
-      .sweep { animation: sweep 3.4s ease-in-out .35s; }
+      .sweep { animation: sweep 5s ease-in-out .35s infinite; }
     }
     @keyframes sweep {
       from { opacity: 1; transform: translateX(-74px); }
-      to { opacity: 1; transform: translateX(224px); }
+      68%, 100% { opacity: 1; transform: translateX(224px); }
     }
   </style>
   <rect x=".5" y=".5" width="223" height="49" rx="13" fill="url(#panel)" stroke="url(#edge)"/>

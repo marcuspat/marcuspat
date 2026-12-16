@@ -18,6 +18,18 @@ def response(name="example", more=False, **changes):
     return json.dumps({"data": {"repositoryOwner": {"repositories": page}}})
 
 
+# Only these original demo recordings may be embedded alongside generated artwork.
+RECORDINGS = [
+    "marcuspat/marcuspat/main/demos/turbo-flow-demo.gif",
+    "marcuspat/marcuspat/main/demos/turbo-flow-wizard-demo.gif",
+    "adventurewave-labs/loopgen-rs/main/demo.gif",
+    "marcuspat/marcuspat/main/demos/ancuria-demo.gif",
+    "marcuspat/netrain/main/demo.gif",
+    "marcuspat/Sentinel/main/demo.gif",
+    "marcuspat/cargo-forge/main/demo.gif",
+]
+
+
 class ProfileTests(unittest.TestCase):
     @patch("subprocess.check_output")
     def test_pagination_and_empty_repo(self, gh):
@@ -58,22 +70,32 @@ class ProfileTests(unittest.TestCase):
         self.assertIn("Visible", "".join(still.itertext()))
         self.assertFalse(any(n.get("visibility") == "hidden" for n in still.iter()))
 
-    def test_every_embed_is_generated(self):
+    def test_all_embeds_are_generated_or_recorded_demos(self):
         keys = {key for _, projects in p.PANELS.values() for key in projects}
         def mock_repos(owner, since):
-            for key in keys | {p.PROFILE}:
+            for key in keys | {p.PROFILE, "creandotumatrix-labs/.github"}:
                 if key.startswith(owner + "/"):
                     yield key, dict(nameWithOwner=key, stargazerCount=1, forkCount=0,
                                     commits=0, latestRelease=None, primaryLanguage=None)
         with patch.object(p, "repositories", mock_repos):
             images = p.generate(datetime(2026, 1, 1, tzinfo=timezone.utc))
+        self.assertIn("creandotumatrix-labs   1", images["organizations"])
+        self.assertIn("Turbo Rig  ·  1", images["sites"])
+        self.assertIn("Commits in 90 days  /  0", images["pipeline"])
+        with self.assertRaisesRegex(ValueError, "Incomplete public"):
+            p.portfolio({})
         path = "profile/README.md" if p.PROFILE.endswith("/.github") else "README.md"
         readme = Path(path).read_text(encoding="utf-8")
         sources = re.findall(r"!\[[^\]]+\]\(([^)]+)\)", readme)
         self.assertEqual(readme.count("!["), len(sources))
         self.assertNotRegex(readme.lower(), r"<\s*(?:img|picture|source|svg)\b|shields\.io")
         prefix = f"https://raw.githubusercontent.com/{p.PROFILE}/profile-graphics/"
-        self.assertCountEqual(sources, [prefix + k + ".svg" for k in images])
+        generated = [prefix + k + ".svg?v=3" for k in images]
+        demos = ["https://raw.githubusercontent.com/" + path for path in RECORDINGS]
+        self.assertCountEqual(sources, generated + demos)
+        self.assertIn("@keyframes tide", images["overview"])
+        self.assertIn("<animateTransform", images["overview"])
+        self.assertIn('class="still"', images["overview"])
         for slug, image in images.items():
             root = ET.fromstring(image)
             ids = [node.get("id") for node in root.iter() if node.get("id")]
@@ -81,6 +103,9 @@ class ProfileTests(unittest.TestCase):
             self.assertIn("prefers-reduced-motion", image, slug)
             if slug == "overview":
                 self.assertIn("@keyframes tide", image)
+            elif slug == "hire":
+                self.assertIn("@keyframes sweep", image)
+                self.assertIn("@marcuspat", image)
             elif slug == "reviews":
                 # The original Packt illustration uses CSS instead of SMIL.
                 source = ET.parse(p.ART_DIR / "packt-review-process.svg")
@@ -99,7 +124,10 @@ class ProfileTests(unittest.TestCase):
                 self.assertIn(".moving{display:none} .still{display:inline}", image)
                 self.assertTrue(any(e.tag.startswith(p.SVG + "animate") for e in moving.iter()))
                 self.assertFalse(any(e.tag.startswith(p.SVG + "animate") for e in still.iter()))
-                self.assertIn(p.PANELS[slug][1][0].split("/")[1], image)
+                if slug in p.PANELS:
+                    self.assertIn(p.PANELS[slug][1][0].split("/")[1], image)
+                else:
+                    self.assertIn(slug, {"entry", "pipeline", "sites", "organizations"})
             self.assertNotRegex(image, r"<(?:image|script|foreignObject)|href=|@import|url\([^#]")
 
 
