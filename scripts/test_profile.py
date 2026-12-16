@@ -18,6 +18,18 @@ def response(name="example", more=False, **changes):
     return json.dumps({"data": {"repositoryOwner": {"repositories": page}}})
 
 
+# Only these original demo recordings may be embedded alongside generated artwork.
+RECORDINGS = [
+    "marcuspat/marcuspat/main/demos/turbo-flow-demo.gif",
+    "marcuspat/marcuspat/main/demos/turbo-flow-wizard-demo.gif",
+    "adventurewave-labs/loopgen-rs/main/demo.gif",
+    "marcuspat/marcuspat/main/demos/ancuria-demo.gif",
+    "marcuspat/netrain/main/demo.gif",
+    "marcuspat/Sentinel/main/demo.gif",
+    "marcuspat/cargo-forge/main/demo.gif",
+]
+
+
 class ProfileTests(unittest.TestCase):
     @patch("subprocess.check_output")
     def test_pagination_and_empty_repo(self, gh):
@@ -58,10 +70,43 @@ class ProfileTests(unittest.TestCase):
         self.assertIn("Visible", "".join(still.itertext()))
         self.assertFalse(any(n.get("visibility") == "hidden" for n in still.iter()))
 
-    def test_every_embed_is_generated(self):
+    def test_portfolio_retains_each_original_animation(self):
+        data = {
+            p.PROFILE: {"nameWithOwner": p.PROFILE},
+            "marcuspat/turbo-flow": {"stargazerCount": 27, "commits": 43},
+            "adventurewave-labs/turbo-rig": {"stargazerCount": 9},
+            "creandotumatrix-labs/.github": {},
+        }
+        cards = p.portfolio(data)
+        expected = {
+            "entry": "entry-points.svg",
+            "pipeline": "verb-chain.svg",
+            "sites": "ecosystem-sites.svg",
+            "organizations": "organizations.svg",
+        }
+        self.assertEqual(set(cards), set(expected) | {"hire"})
+
+        def motion(root):
+            return [(e.tag, e.attrib) for e in root.iter() if e.tag.startswith(p.SVG + "animate")]
+
+        for name, filename in expected.items():
+            with self.subTest(card=name):
+                original = motion(ET.parse(p.ART_DIR / filename))
+                self.assertTrue(original)
+                self.assertEqual(motion(ET.fromstring(cards[name])), original)
+        self.assertIn("@marcuspat  ·  2 public repositories", cards["entry"])
+        self.assertIn("Commits in 90 days  /  43", cards["pipeline"])
+        self.assertIn("Turbo Flow  ·  27", cards["sites"])
+        self.assertIn("Turbo Rig  ·  9", cards["sites"])
+        self.assertIn("creandotumatrix-labs   1", cards["organizations"])
+        del data["creandotumatrix-labs/.github"]
+        with self.assertRaisesRegex(ValueError, "Incomplete public"):
+            p.portfolio(data)
+
+    def test_all_embeds_are_generated_or_recorded_demos(self):
         keys = {key for _, projects in p.PANELS.values() for key in projects}
         def mock_repos(owner, since):
-            for key in keys | {p.PROFILE}:
+            for key in keys | {p.PROFILE, "creandotumatrix-labs/.github"}:
                 if key.startswith(owner + "/"):
                     yield key, dict(nameWithOwner=key, stargazerCount=1, forkCount=0,
                                     commits=0, latestRelease=None, primaryLanguage=None)
@@ -73,7 +118,12 @@ class ProfileTests(unittest.TestCase):
         self.assertEqual(readme.count("!["), len(sources))
         self.assertNotRegex(readme.lower(), r"<\s*(?:img|picture|source|svg)\b|shields\.io")
         prefix = f"https://raw.githubusercontent.com/{p.PROFILE}/profile-graphics/"
-        self.assertCountEqual(sources, [prefix + k + ".svg" for k in images])
+        generated = [prefix + k + ".svg?v=3" for k in images]
+        demos = ["https://raw.githubusercontent.com/" + path for path in RECORDINGS]
+        self.assertCountEqual(sources, generated + demos)
+        self.assertIn("@keyframes tide", images["overview"])
+        self.assertIn("<animateTransform", images["overview"])
+        self.assertIn('class="still"', images["overview"])
         for slug, image in images.items():
             root = ET.fromstring(image)
             ids = [node.get("id") for node in root.iter() if node.get("id")]
@@ -81,6 +131,9 @@ class ProfileTests(unittest.TestCase):
             self.assertIn("prefers-reduced-motion", image, slug)
             if slug == "overview":
                 self.assertIn("@keyframes tide", image)
+            elif slug == "hire":
+                self.assertIn("@keyframes sweep", image)
+                self.assertIn("@marcuspat", image)
             elif slug == "reviews":
                 # The original Packt illustration uses CSS instead of SMIL.
                 source = ET.parse(p.ART_DIR / "packt-review-process.svg")
@@ -99,7 +152,8 @@ class ProfileTests(unittest.TestCase):
                 self.assertIn(".moving{display:none} .still{display:inline}", image)
                 self.assertTrue(any(e.tag.startswith(p.SVG + "animate") for e in moving.iter()))
                 self.assertFalse(any(e.tag.startswith(p.SVG + "animate") for e in still.iter()))
-                self.assertIn(p.PANELS[slug][1][0].split("/")[1], image)
+                if slug in p.PANELS:
+                    self.assertIn(p.PANELS[slug][1][0].split("/")[1], image)
             self.assertNotRegex(image, r"<(?:image|script|foreignObject)|href=|@import|url\([^#]")
 
 

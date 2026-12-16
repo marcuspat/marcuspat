@@ -115,7 +115,9 @@ def svg(title, height, elements):
         '<defs><linearGradient id="ink">'
         f'<stop stop-color="{SECONDARY}"/><stop offset="1" stop-color="{ACCENT}"/>'
         '</linearGradient></defs>',
-        rect(0, 0, 960, height, "#0b1121", 18), *elements, "</svg>", ""
+        rect(0, 0, 960, height, "#0b1121", 18), *elements,
+        f'<rect x="1" y="1" width="958" height="{height-2}" rx="17" '
+        'fill="none" stroke="#475975" stroke-width="2"/>', "</svg>", ""
     ])
 
 
@@ -201,7 +203,7 @@ def wave():
 
 def overview(repos, day):
     art = [label(38, 43, f"@{OWNER}    /    {day} UTC", 18, ACCENT, 600),
-           label(36, 105, NAME, 46, weight=700)]
+           label(36, 105, "GitHub activity", 46, weight=700)]
     art.append(wave())
     art.append(rect(38, 150, 884, 1, "#303950"))
     counts = [len(repos)] + [sum(r[field] for r in repos)
@@ -226,7 +228,10 @@ def overview(repos, day):
                     rect(38+222*i, 346, 12, 12, color, 3),
                     label(59+222*i, 358, f"{brief(lang, 12)}  {n}", 18)])
         x += width
-    return svg(NAME, 388, art)
+    banner, offset = diagram("banner.svg")
+    return svg(NAME, offset + 388, [
+        banner, f'<g transform="translate(0 {offset})">', *art, "</g>"
+    ])
 
 
 def panel(title, rows, slug=None):
@@ -257,16 +262,58 @@ def panel(title, rows, slug=None):
     return svg(title, height, art)
 
 
+def illustrated_summary(title, asset, caption):
+    scene, bottom = diagram(asset)
+    return svg(title, bottom + 56, [
+        scene, label(480, bottom + 35, caption, 19, ACCENT, 600, "middle")
+    ])
+
+
+def hire_button(login):
+    """Keep the original sweep and identify the owner from GitHub."""
+    root = ET.parse(ART_DIR / "hire-me.svg").getroot()
+    root.find(SVG + "text").set("y", "24")
+    handle = ET.SubElement(root, SVG + "text", {
+        "x": "125", "y": "41", "font-size": "13", "text-anchor": "middle",
+        "font-family": "system-ui, sans-serif", "fill": ACCENT
+    })
+    handle.text = "@" + login
+    return ET.tostring(root, encoding="unicode")
+
+
+def portfolio(data):
+    by_owner = Counter(key.split("/")[0] for key in data)
+    if not all(by_owner[o] for o in (OWNER, "adventurewave-labs", "creandotumatrix-labs")):
+        raise ValueError("Incomplete public repository counts")
+    login = data[PROFILE]["nameWithOwner"].split("/")[0]
+    flow = data["marcuspat/turbo-flow"]
+    rig = data["adventurewave-labs/turbo-rig"]
+    scope = " · ".join(f"{owner}   {by_owner[owner]}" for owner in sorted(by_owner))
+    return {
+        "hire": hire_button(login),
+        "entry": illustrated_summary("Portfolio", "entry-points.svg",
+                                     f"@{login}  ·  {by_owner[OWNER]} public repositories excluding forks"),
+        "pipeline": illustrated_summary("Pipeline", "verb-chain.svg",
+                                         f"Turbo Flow  ·  Commits in 90 days  /  {flow['commits']}"),
+        "sites": illustrated_summary("Ecosystem", "ecosystem-sites.svg",
+                                      f"GitHub stars    /    Turbo Flow  ·  {flow['stargazerCount']}    /    "
+                                      f"Turbo Rig  ·  {rig['stargazerCount']}"),
+        "organizations": illustrated_summary("Organizations", "organizations.svg",
+                                              "Public repos excluding forks   /   " + scope),
+    }
+
+
 def generate(now):
     since = (now - timedelta(days=90)).strftime("%Y-%m-%dT%H:%M:%SZ")
     owners = {key.split("/")[0] for _, keys in PANELS.values() for key in keys}
-    data = {k: r for owner in sorted(owners | {OWNER}) for k, r in repositories(owner, since)}
+    data = {k: r for owner in sorted(owners | {OWNER, "creandotumatrix-labs"}) for k, r in repositories(owner, since)}
     own = [r for k, r in data.items() if k.startswith(OWNER + "/")]
     if not own:
         raise ValueError("Empty profile")
     images = {"overview": overview(own, now.date())}
     for slug, (title, keys) in PANELS.items():
         images[slug] = panel(title, [data[k] for k in keys], slug)
+    images.update(portfolio(data))
     for image in images.values():
         ET.fromstring(image)
     return images
