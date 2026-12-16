@@ -2,7 +2,9 @@
 
 ![Marcus Patman — Public repositories, stars, forks and commits over 90 days](https://raw.githubusercontent.com/marcuspat/marcuspat/profile-graphics/overview.svg)
 
-Owned public repositories, excluding forks. Commits include all contributors on default branches over the last 90 days. [Data and daily refresh](https://github.com/marcuspat/marcuspat/blob/main/scripts/README.md).
+Every day, [GitHub Actions](https://github.com/marcuspat/marcuspat/blob/main/.github/workflows/profile.yml) runs [a Python script in this repository](https://github.com/marcuspat/marcuspat/blob/main/scripts/profile.py) that fetches public data from GitHub’s GraphQL API and generates every graphic on this page as an SVG.
+
+The [overview](https://github.com/marcuspat/marcuspat/blob/main/scripts/README.md) counts public repositories owned by @marcuspat, excluding forks. Commit totals cover all contributors on default branches over the last 90 days.
 
 **Los Angeles, CA · Principal Agentic & Platform Engineer**
 
