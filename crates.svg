@@ -120,8 +120,8 @@
 <text x="637" y="244" font-size="20" fill="#f6f8ff" font-weight="500" text-anchor="end">2</text>
 <text x="718" y="244" font-size="20" fill="#f6f8ff" font-weight="500" text-anchor="end">0</text>
 <rect x="752" y="231" width="111.00" height="10" rx="5" fill="#273248"/>
-<rect x="752" y="231" width="82.81" height="10" rx="5" fill="url(#ink)"/>
-<text x="926" y="244" font-size="20" fill="#f6f8ff" font-weight="500" text-anchor="end">47</text>
+<rect x="752" y="231" width="35.24" height="10" rx="5" fill="url(#ink)"/>
+<text x="926" y="244" font-size="20" fill="#f6f8ff" font-weight="500" text-anchor="end">20</text>
 <rect x="34" y="263" width="892.00" height="1" rx="0" fill="#293349"/>
 <text x="34" y="298" font-size="20" fill="#f6f8ff" font-weight="600" text-anchor="start">secret-scan</text>
 <text x="402" y="298" font-size="19" fill="#61e2ff" font-weight="500" text-anchor="start">v0.2.6</text>
