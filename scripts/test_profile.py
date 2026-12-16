@@ -47,6 +47,17 @@ class ProfileTests(unittest.TestCase):
         row["latestRelease"]["isDraft"] = True
         self.assertNotIn("&lt;x", p.panel("A", [row]))
 
+    def test_still_preserves_group_and_viewbox_dimensions(self):
+        source = ET.fromstring(
+            '<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 600 100">'
+            '<g><animateMotion path="M0 0 L10 10"/><text>Visible</text></g></svg>')
+        with patch.object(ET, "parse", return_value=ET.ElementTree(source)):
+            image, offset = p.diagram("test.svg")
+        self.assertEqual(offset, 168)
+        still = ET.fromstring(image).find('.//*[@class="still"]')
+        self.assertIn("Visible", "".join(still.itertext()))
+        self.assertFalse(any(n.get("visibility") == "hidden" for n in still.iter()))
+
     def test_every_embed_is_generated(self):
         keys = {key for _, projects in p.PANELS.values() for key in projects}
         def mock_repos(owner, since):
@@ -63,7 +74,32 @@ class ProfileTests(unittest.TestCase):
         self.assertNotRegex(readme.lower(), r"<\s*(?:img|picture|source|svg)\b|shields\.io")
         prefix = f"https://raw.githubusercontent.com/{p.PROFILE}/profile-graphics/"
         self.assertCountEqual(sources, [prefix + k + ".svg" for k in images])
-        for image in images.values():
+        for slug, image in images.items():
+            root = ET.fromstring(image)
+            ids = [node.get("id") for node in root.iter() if node.get("id")]
+            self.assertEqual(len(ids), len(set(ids)), slug)
+            self.assertIn("prefers-reduced-motion", image, slug)
+            if slug == "overview":
+                self.assertIn("@keyframes tide", image)
+            elif slug == "reviews":
+                # The original Packt illustration uses CSS instead of SMIL.
+                source = ET.parse(p.ART_DIR / "packt-review-process.svg")
+                css = source.findtext(p.SVG + "style")
+                self.assertIn("@keyframes handoff", css)
+                self.assertIn("animation: handoff", css)
+                self.assertIn("prefers-reduced-motion: no-preference", css)
+                self.assertEqual(root.findtext(".//" + p.SVG + "style"), css)
+                self.assertIsNotNone(root.find('.//*[@class="pulse"]'))
+            else:
+                moving = root.find('.//*[@class="moving"]')
+                still = root.find('.//*[@class="still"]')
+                self.assertIsNotNone(moving, slug)
+                self.assertIsNotNone(still, slug)
+                self.assertIsNotNone(still.find(".//" + p.SVG + "text"), slug)
+                self.assertIn(".moving{display:none} .still{display:inline}", image)
+                self.assertTrue(any(e.tag.startswith(p.SVG + "animate") for e in moving.iter()))
+                self.assertFalse(any(e.tag.startswith(p.SVG + "animate") for e in still.iter()))
+                self.assertIn(p.PANELS[slug][1][0].split("/")[1], image)
             self.assertNotRegex(image, r"<(?:image|script|foreignObject)|href=|@import|url\([^#]")
 
 
